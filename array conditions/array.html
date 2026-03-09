@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body></body>
+</html>
+<script>
+  // push
+
+  let arr = ["Zeel", "Mit", "Pratham", "Riya", "Dhruvi", "Trith", "Piyu"];
+  console.log("push");
+  arr.push("Krunal");
+  console.log(arr);
+  arr.push("Priya");
+  console.log(arr);
+
+  // pop
+
+  let arra = ["Zeel", "Mit", "Pratham", "Riya", "Dhruvi", "Trith", "Piyu"];
+  arra.pop();
+  console.log("pop");
+  console.log(arra);
+
+  // snift-delete
+
+  let array = ["Zeel", "Mit", "Pratham", "Riya", "Dhruvi", "Trith", "Piyu"];
+  console.log("shift-delete");
+  array.shift();
+  console.log(array);
+
+  // unsnift-add
+
+  let ak = ["Zeel", "Mit", "Pratham", "Riya", "Dhruvi", "Trith", "Piyu"];
+  console.log("unshift-add");
+  ak.unshift("Dhruv");
+  console.log(ak);
+
+  // unsnift-add
+
+  let ab = ["Zeel", "Mit", "Pratham", "Riya", "Dhruvi", "Trith", "Piyu"];
+  console.log("unshift-add");
+  ab.unshift("Dhruv");
+  console.log(ab);
+
+  //  Splice
+
+  let kk = ["Zeel", "Mit", "Pratham", "Riya", "Dhruvi", "Trith", "Piyu"];
+  console.log("Splice");
+  kk.splice(5, 0, "Jay");
+  console.log(kk);
+
+  //  slice
+  let mm = ["Zeel", "Mit", "Pratham", "Riya", "Dhruvi", "Trith", "Piyu"];
+  console.log("slice");
+  let a = mm.slice(0, 4);
+  console.log(a);
+
+  // indexOf
+
+  let jj = ["Zeel", "Mit", "Pratham", "Riya", "Dhruvi", "Trith", "Piyu"];
+  console.log("indexOf");
+  let ww = jj.indexOf("Mit");
+  console.log(ww);
+
+  // Sort
+  let ss = ["Zeel", "Mit", "Pratham", "Riya", "Dhruvi", "Trith", "Piyu"];
+  console.log("Sort");
+  ss.sort();
+  console.log(ss);
+
+  //concat
+
+  let hh = [5, 6, 7, 8];
+  let gg = [1, 2, 3, 4];
+  let oo = gg.concat(hh);
+  console.log(oo);
+
+  // include
+  let SS = ["Zeel", "Mit", "Pratham", "Riya", "Dhruvi", "Trith", "Piyu"];
+  console.log("include");
+  let DD = SS.includes("Tirth");
+  let LL = SS.includes("MANGO");
+  console.log(DD);
+  console.log(LL);
+
+  // join
+  let AA = ["Zeel", "Mit", "Pratham", "Riya", "Dhruvi", "Trith", "Piyu"];
+  let E = AA.join("-");
+  console.log(E);
+
+  //reduce
+
+  let numbers = [1, 2, 3, 4, 5];
+
+  //callback functhion
+
+  let bb1 = numbers.reduce((Zeel, Mit) => {
+    return Zeel - Mit;
+  });
+  console.log(bb1);
+
+  //filter
+
+  let filter1 = [
+    { name: "Honda HE-V", Raking: 40, Popularity: 44 },
+    { name: "Ford Model A", Raking: 19, Popularity: 59 },
+    { name: "Dodge Caravan", Raking: 125, Popularity: 47 },
+    { name: "BMW 335", Raking: 113, Popularity: 48 },
+  ];
+
+  let car = filter1.filter((lab) => {
+    return lab.Raking >= 45;
+  });
+  let car1 = filter1.filter((lab) => {
+    return lab.Popularity <= 45;
+  });
+
+  console.log(car);
+  console.log(car1);
+
+  // for Each
+
+  let game = [
+    "Shadows of the Enchanted Realm",
+    "The Chronicles of the Arcane Guardians",
+    "Legends of the Celestial Kingdoms",
+    "Whispers of the Forgotten Magic",
+    "The Tale of the Mystic Sorceress",
+    "Echoes from the Elderwood Sanctuary",
+    "Rise of the Celestial Dragonborn",
+    "The Saga of the Lost Elven Heirloom",
+    "Convergence of the Elemental Spirits",
+    "Secrets of the AncientSpellweavers",
+  ];
+
+  game.forEach((value, index) => {
+    console.log(value);
+  });
+
+  // map
+</script>

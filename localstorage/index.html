@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form id="user_form">
+      <label for="name">Name:- </label>
+      <input type="text" id="name" />
+      <br /><br />
+      <label for="Password">Password:- </label>
+      <input type="password" id="password" />
+      <br /><br />
+      <label for="email">Email:- </label>
+      <input type="email" id="email" />
+      <br /><br />
+      <label for="comment">Comments:- </label>
+      <textarea name="comment" id="comment"></textarea>
+      <br /><br />
+      <input type="checkbox" id="check" />
+      <label for="check">Subscribe to Newsletter</label>
+      <br /><br />
+      <label for="">Gender:- </label>
+      <input type="radio" name="gender" id="male" value="Male" />
+      <label for="male">Male</label>
+      <input type="radio" name="gender" id="female" value="Female" />
+      <label for="female">Female</label>
+      <input type="radio" name="gender" id="Other" value="Other" />
+      <label for="other">Other</label>
+      <br /><br />
+      <select name="role" id="role">
+        <option value="">---Please Select---</option>
+        <option value="Admin">Admin</option>
+        <option value="Editor">Editor</option>
+        <option value="Viewer">Viewer</option>
+      </select>
+      <br /><br />
+      <button type="submit" id="submit_btn">Submit</button>
+    </form>
+  </body>
+</html>
+<script>
+  document.getElementById("user_form").addEventListener("submit", (event) => {
+    event.preventDefault();
+    let name = document.getElementById("name").value;
+    let pass = document.getElementById("password").value;
+    let email = document.getElementById("email").value;
+    let comment = document.getElementById("comment").value;
+    let newsletter = document.getElementById("check").checked;
+    let gender = document.querySelector(
+      'input[name = "gender"]:checked'
+    )?.value;
+    let role = document.getElementById("role").value;
+  });
+</script>

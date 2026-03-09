@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body></body>
+</html>
+<script>
+  const employee = [
+    { name: "Mit", monthlysalary: 5000, position: "Manager" },
+    { name: "Zeel", monthlysalary: 10000, position: "HR" },
+    { name: "Pratham", monthlysalary: 7000, position: "Developer" },
+    { name: "Riya", monthlysalary: 9000, position: "Director" },
+    { name: "Punu", monthlysalary: 6000, position: "Developer" },
+  ];
+  employee.map((employees, i) =>
+    document.write(
+      "Name is: " +
+        employees.name +
+        "<br>" +
+        "Annula Salary: " +
+        employees.monthlysalary * 12 +
+        "<br>" +
+        "Position: " +
+        employees.position +
+        "<br><br><br>"
+    )
+  );
+</script>
